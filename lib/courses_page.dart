@@ -156,8 +156,8 @@ class _CoursesPageState extends State<CoursesPage> {
               ),
             ),
 
-            SizedBox(height: 10,),
-            isVedioselect? VedioSection() : DescriptionSection(), 
+            SizedBox(height: 10),
+            isVedioselect ? DescriptionSection() : VedioSection(),
           ],
         ),
       ),
